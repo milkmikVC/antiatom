@@ -1,0 +1,11 @@
+{
+  "antiatom-session-bootstrap": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./scripts/session_start.sh",
+        "timeout": 5
+      }
+    ]
+  }
+}

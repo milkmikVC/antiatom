@@ -1,0 +1,19 @@
+{
+  "name": "antiatom",
+  "displayName": "AntiAtom",
+  "version": "1.0.0",
+  "author": {
+    "name": "milkmikVC",
+    "url": "https://github.com/milkmikVC"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/milkmikVC/antiatom"
+  },
+  "description": "Single-agent TypeScript engineering plugin: one-time repository diagnosis & hardening (code duplication, dual-track imports, docs drift, lint guardrails) plus ongoing lightweight rules, session hook, component map, and blast-radius lookup.",
+  "suggestedPrompts": [
+    "对当前仓库跑一次 antiatom 的 repo-audit 体检，找出重复组件、双轨引入、文档坏链和缺失的硬门禁",
+    "用 code-map 扫描当前仓库，生成 .agents/code-map/ 组件变体表和反向依赖图",
+    "查一下修改这个公共文件的爆炸半径（直接和间接上游调用方）"
+  ]
+}
